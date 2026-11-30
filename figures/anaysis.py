@@ -1,9 +1,7 @@
 import pandas as pd
 
-# Load dataset
 df = pd.read_csv("clean_dataJoanna(1).csv")
 
-# Basic information
 print("FIRST 5 ROWS")
 print(df.head())
 
